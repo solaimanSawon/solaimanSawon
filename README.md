@@ -30,7 +30,7 @@ A full-stack web application mimicking core ride-sharing functionality with user
 ---
 
 ### 🛒 SwiftCart — E-Commerce Web Platform
-**Repository:** [github.com/solaimanSawon/SwiftCart](https://github.com/solaimanSawon/SwiftCart)
+**Repository:** [github.com/solaimanSawon/SwiftCart](https://github.com/solaimanSawon/-SwiftCart)
 
 An e-commerce web platform engineered for seamless product catalog navigation and interactive cart workflows.
 
