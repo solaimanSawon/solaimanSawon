@@ -46,6 +46,8 @@ What drives me is building systems that are **maintainable, performant, and solv
 - Connecting the Blazor web app to the PIRTHEAMS database through McMiniAPI and stored procedures, module by module
 - Bengali–English localisation, QR login, and a Flutter mobile app with cattle list and details
 - Stack: .NET 10 · Blazor Interactive Server · MudBlazor · C# · SQL Server · Stored Procedures · Flutter
+- Supporting TSOM (Telecommunication Service & Operation Management, tsom.metal-bd.com), an MVC system: bug fixes, problem solving, backend updates, and production support
+- TSOM covers work orders, employee and PG utilization, service & maintenance, tasks, incident reports, inventory, and user management
 
 ---
 
