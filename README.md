@@ -1,85 +1,97 @@
-# Hi there, I'm Solaiman Sawon 👋
+# Hi, I'm Solaiman Sawon 👋
 
-## 👨‍💻 About Me
+**Junior Software Engineer at Pirthe Limited · Full-Stack Developer · Dhaka, Bangladesh**
 
-I'm a passionate **Full-Stack Web Application Developer** dedicated to building modern, scalable, and secure web applications. I work across the full stack — **React, TypeScript, JavaScript** on the frontend, and **Node.js, Express, MongoDB, PHP, C#** on the backend — with a strong interest in clean code architecture and algorithmic problem solving in **C++**.
+I build production web applications end to end — from database and API design to the user interface. Currently I work on **Agro_Pirthe**, a cattle farm management system used in production, and I build full-stack MERN applications with clean architecture, secure authentication, and real-world business logic.
 
-What drives me isn't just writing code — it's architecting systems that are maintainable, performant, and solve real-world problems smoothly. From implementing secure authentication and dynamic fare calculation algorithms to designing responsive user interfaces, I focus on delivering seamless digital experiences.
+---
 
-* 🛰️ **Currently building:** Scalable full-stack MERN & TypeScript applications
-* 📚 **Learning:** Advanced System Design, Backend Optimization, & Docker
-* 🤝 **Open to:** Full-Stack Developer roles, Junior Software Engineer positions, & Freelance projects
-* 📍 **Based in:** Dhaka, Bangladesh
+## 🚀 Currently Working On
+
+### Agro_Pirthe — Cattle Farm Management System
+Production system at Pirthe Limited for managing cattle, stock, investors, milk collection, daily tasks, and reports.
+
+- **Stack:** .NET 10 · Blazor Interactive Server · MudBlazor · C# · SQL Server (PIRTHEAMS) · Stored Procedures · McMiniAPI
+- **Mobile:** Flutter app with QR login, cattle list and details
+- **Work:** Cattle, investor, shed/pen, milk, task and dashboard modules, Bengali–English localisation, QR login with same-network check
+
+> This repository is private, so it is not linked here.
 
 ---
 
 ## 🏆 Featured Projects
 
-### 🚖 Uber Application — Ride-Sharing Web Platform
-**Live:** [uber-app-pearl.vercel.app](https://uber-app-pearl.vercel.app)  
-**Repository:** [github.com/solaimanSawon/Uber_App](https://github.com/solaimanSawon/Uber_App)
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **Uber Application** | Ride-sharing web app with user/captain roles, location search, and dynamic fares | React, Node.js, Express, MongoDB, JWT, Bcrypt | [Live](https://uber-app-pearl.vercel.app) · [Repo](https://github.com/solaimanSawon/Uber_App) |
+| **SwiftCart** | E-commerce platform with product search, filtering, and cart workflows | JavaScript, React | [Repo](https://github.com/solaimanSawon/-SwiftCart) |
+| **TeachSmart** | Educational management system for students and courses | PHP, MySQL | [Repo](https://github.com/solaimanSawon/teachSmart_in_PHP) |
+| **QuranAPI** | REST API for Quran data | C#, .NET | [Repo](https://github.com/solaimanSawon/QuranAPI) |
+| **Portfolio** | Personal portfolio website | TypeScript, React | [Live](https://solaimanmolla.vercel.app/) · [Repo](https://github.com/solaimanSawon/Portfolio) |
 
-A full-stack web application mimicking core ride-sharing functionality with user/captain interactions, location searching, and live trip logic.
-
-**Highlights:**
-* **Dual-Role Authentication:** Role-Based Access Control (RBAC) for Users and Captains powered by JWT & Bcrypt.
-* **Fare & Location System:** Dynamic ride fare calculation based on distance and vehicle categories (Car, Auto, Moto).
-* **Protected Routes & State:** Secure client-side routing with context-driven state management in React.
-* **Production Deployment:** Frontend hosted on Vercel, REST API backend deployed on Render with MongoDB Atlas.
-
----
-
-### 🛒 SwiftCart — E-Commerce Web Platform
-**Repository:** [github.com/solaimanSawon/SwiftCart](https://github.com/solaimanSawon/-SwiftCart)
-
-An e-commerce web platform engineered for seamless product catalog navigation and interactive cart workflows.
-
-**Highlights:**
-* Responsive mobile-first UI with modern product filtering and search capabilities.
-* Modular frontend state architecture for dynamic shopping cart operations.
+### Uber Application — highlights
+- Dual-role authentication (User / Captain) with JWT and Bcrypt, role-based access control
+- Dynamic fare calculation by distance and vehicle type (Car, Auto, Moto)
+- Location search with autocomplete, protected routes, and context-driven state
+- Frontend on Vercel, backend API on Render, database on MongoDB Atlas
 
 ---
 
-### 🎓 TeachSmart — Educational Management System
-**Repository:** [github.com/solaimanSawon/teachSmart_In_PHP](https://github.com/solaimanSawon/teachSmart_In_PHP)
+## 🛠️ Tech Stack
 
-An educational management platform developed using PHP & MySQL for handling student and course administration workflows.
-
----
-
-## 🛠️ Tech Stack & Skills
-
-**Languages:**
+**Languages**
+![C#](https://img.shields.io/badge/-C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Dart](https://img.shields.io/badge/-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-**Frontend & Backend:**
+**Frontend & Mobile**
 ![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Blazor](https://img.shields.io/badge/-Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/-TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-**Databases & Deployment:**
+**Backend**
+![.NET](https://img.shields.io/badge/-.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/-Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+
+**Databases & Tools**
+![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+
+---
+
+## 🎓 Education
+
+**B.Sc. in Computer Science & Engineering** — Daffodil International University, 2026 · CGPA 3.10 / 4.00
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=solaimanSawon&show_icons=true&theme=dark&hide_border=true" alt="solaimanSawon's github stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solaimanSawon&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=solaimanSawon&show_icons=true&theme=dark&hide_border=true" alt="Solaiman Sawon's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solaimanSawon&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=solaimanSawon&theme=dark&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
 
-## 📫 Connect with Me
+## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/solaiman-molla-sawon/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://solaimanmolla.vercel.app/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:solaimansawon777@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/01solaimansawon)
+
+**Open to:** Full-Stack Developer roles and freelance projects · **Learning:** Advanced System Design, Backend Optimization, Docker
