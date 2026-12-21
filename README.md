@@ -1,39 +1,27 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=500&lines=const+developer+%3D+%22Solaiman+Sawon%22;role+%3D+%22Junior+Software+Engineer%22;location+%3D+%22Dhaka%2C+Bangladesh%22;status+%3D+%22Building+Agro\_Pirthe%22" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=2500&pause=800&color=0EA5E9&center=true&vCenter=true&width=520&lines=const+developer+%3D+%22Solaiman+Molla%22;role+%3D+%22Junior+Software+Engineer%22;stack+%3D+%22.NET+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Flutter%22;status+%3D+%22Building+production+ERP+systems%22" />
 </p>
 
-<h1 align="center">Solaiman Sawon</h1>
-<h3 align="center">Junior Software Engineer · Full-Stack Developer · Production Systems</h3>
+<h1 align="center">Solaiman Molla</h1>
+<h3 align="center">Junior Software Engineer · Full-Stack Developer · ERP & Production Systems</h3>
 
 <p align="center">
-  <a href="https://solaimanmolla.vercel.app/" target="\_blank">
-    <img src="https://img.shields.io/badge/Portfolio-solaimanmolla.vercel.app-0ea5e9?style=flat-square&logo=vercel&logoColor=white" />
-  </a>
-  <a href="mailto:solaimansawon777@gmail.com">
-    <img src="https://img.shields.io/badge/Email-solaimansawon777@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/solaiman-molla-sawon/" target="\_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://x.com/01solaimansawon" target="\_blank">
-    <img src="https://img.shields.io/badge/X-01solaimansawon-000000?style=flat-square&logo=x&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=solaimanSawon&style=flat-square&color=00F7FF&label=Profile+Views" />
+  <a href="https://solaimanmolla.vercel.app"><img src="https://img.shields.io/badge/Portfolio-solaimanmolla.vercel.app-0ea5e9?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="mailto:solaimansawon777@gmail.com"><img src="https://img.shields.io/badge/Email-solaimansawon777@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/solaiman-molla-sawon/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/01solaimansawon"><img src="https://img.shields.io/badge/X-01solaimansawon-000000?style=flat-square&logo=x&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=solaimanSawon&style=flat-square&color=0ea5e9&label=Profile+Views" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **B.Sc CSE graduate from Daffodil International University** who builds production web applications end to end — from database and API design to the user interface.
+I'm a **B.Sc. CSE graduate from Daffodil International University** and a **Junior Software Engineer at Pirthe Limited**, where I build **Agro_Pirthe**, a production livestock farm ERP. I build systems end to end — database and API design, business logic, and the user interface — across **.NET/Blazor**, **React/Node.js**, **PostgreSQL/SQL Server**, and **Flutter**.
 
-I currently work as a **Junior Software Engineer at Pirthe Limited**, where I build **Agro\_Pirthe**, a cattle farm management system used in production. My stack spans **.NET, Blazor, C#** on the backend and **React, TypeScript, JavaScript** on the frontend, with **SQL Server** and **Flutter** for mobile.
-
-What drives me is building systems that are **maintainable, performant, and solve real problems**.
-
-- 🔭 Currently building: Agro\_Pirthe — cattle, stock, investor, milk, task and dashboard modules
-- 📚 Learning: Advanced System Design, Backend Optimization, Docker
-- 🤝 Open to: Full-Stack Developer roles and freelance projects
+- 🔭 Currently building: Agro_Pirthe — livestock, inventory, investor, milk, task and dashboard modules
+- 🧩 Focus: ERP systems, role-based access, approvals, audit logs, reports
+- 🏆 Competitive programming: Codeforces **1448 (Specialist)** · LeetCode **1749** · CodeChef **1660**
 - 🌍 Based in Dhaka, Bangladesh
 
 ---
@@ -42,159 +30,88 @@ What drives me is building systems that are **maintainable, performant, and solv
 
 **Junior Software Engineer** · Pirthe Limited, Dhaka · *Jun 2026 – Present*
 
-- Building Agro Pirthe, a production cattle farm management system.
-- Working on web and mobile features for farm operations
-- Stack: .NET 10 · Blazor Interactive Server · MudBlazor · C# · SQL Server · Flutter
-- Supporting TSOM (Telecommunication Service & Operation Management), an MVC system: bug fixes, problem solving, backend updates, and production support
-- TSOM covers work orders, employee and PG utilization, service & maintenance, tasks, incident reports, inventory, and user management
-- Flutter bug fixes for the Metal app
+- Building **Agro_Pirthe**, a production cattle farm management ERP with Bengali–English localisation and QR-code login, plus a companion Flutter app.
+- Stack: `.NET 10` · `Blazor Interactive Server` · `MudBlazor` · `C#` · `SQL Server` · `Flutter`
+- Production support, bug fixing and backend updates for **TSOM / Metal**, a telecommunication service & operation management system (work orders, utilization, tasks, incidents, inventory, user management), and Flutter fixes for the Metal technician app.
 
 ---
 
 ## 🏆 Featured Projects
 
-### 🐄 Agro Pirthe — Cattle Farm Management System
+### 🐄 Agro_Pirthe — Livestock Farm ERP
+> Production system at Pirthe Limited
 
-> Production system at Pirthe Limited.
+Modular ERP for cattle, stock, investors, milk collection/sales, daily tasks, incidents and dashboards, with role-based permissions, Bengali–English UI and QR login between web and mobile.
+**Tech:** `.NET 10` · `Blazor` · `MudBlazor` · `SQL Server` · `Flutter`
 
-A cattle farm management system for managing cattle, stock, investors, milk collection, daily tasks, and reports.
+### 🧰 SoftStack — Software Marketplace
+> **Live:** [softstack-eight.vercel.app](https://softstack-eight.vercel.app) · **Code:** [GitHub](https://github.com/solaimanSawon/softstack)
 
-**Highlights:**
+AWS Marketplace-style catalogue of business software with category/search/filter, monthly–yearly plans, subscriptions with invoices, verified-subscriber reviews, a seller centre with pending approval, and an admin panel with commission tracking.
+**Tech:** `Node.js` · `Express` · `JavaScript` · `Vercel`
 
-- Junior Software Engineer building cattle, investor, shed/pen, milk, task, and dashboard modules
-- Working on web and mobile features for farm operations
-- Tech: `.NET 10` · `Blazor` · `MudBlazor` · `C#` · `SQL Server` · `Flutter`
+### 🧵 SutaERP — Garment Factory ERP
+> **Live:** [sutaerp.vercel.app](https://sutaerp.vercel.app) · **Code:** [GitHub](https://github.com/solaimanSawon/sutaerp)
 
----
+HR, attendance/shift/overtime/leave, payroll with payslips, merchandising orders with timeline, production efficiency and defects, fabric inventory, shipment/export and compliance — with role logins, approval flows, audit log and printable reports.
+**Tech:** `Node.js` · `Express` · `Chart.js` · `Vercel`
 
-### 🔧 Metal — Telecommunication Service & Operation Management
+### 💊 MedSheba — Bangladesh Medicine Guide
+> **Live:** [medsheba.vercel.app](https://medsheba.vercel.app) · **Code:** [GitHub](https://github.com/solaimanSawon/medsheba)
 
-> Company project at Pirthe Limited.
+Medicine guide with **33,282 medicines** in PostgreSQL: full monographs, alternate brands, Bangla/English UI, a symptom guide, lab-report checker (image/PDF, processed in-browser), hospital finder, interaction checker and first-aid guides. Data from legal, free sources (DGDA, BDMedData CC0, openFDA) with on-site references.
+**Tech:** `Node.js` · `Express` · `PostgreSQL (Neon)` · `Vercel`
 
-A telecommunication service and operation management system for Metal, with work orders, employee and PG utilization, and service operations.
+### 🛒 BazaarBD — Multi-Vendor Marketplace
+> **Live:** [bazaarbd-o49i.onrender.com](https://bazaarbd-o49i.onrender.com) · **Code:** [GitHub](https://github.com/solaimanSawon/bazaarbd)
 
-**Highlights:**
-
-- Bug fixes, problem solving, backend updates, and production support
-- Working on work order, utilization, service, task, incident, inventory, and user management features
-- Tech: `MVC`
-
----
-
-### 🚖 Uber Application — Ride-Sharing Web Platform
-
-> **Live:** [uber-app-pearl.vercel.app](https://uber-app-pearl.vercel.app) · **Code:** [GitHub](https://github.com/solaimanSawon/Uber_App)
-
-A full-stack web application mimicking core ride-sharing functionality with user/captain interactions, location searching, and live trip logic.
-
-**Highlights:**
-
-- Dual-role authentication (User / Captain) with JWT and Bcrypt, role-based access control
-- Dynamic fare calculation by distance and vehicle type (Car, Auto, Moto)
-- Location search with autocomplete, protected routes, and context-driven state
-- Tech: `React` · `Node.js` · `Express` · `MongoDB` · `JWT` · `Bcrypt` · `Vercel` · `Render`
+Buyer, seller and admin panels; transactional checkout with stock control, coupons, 8% commission and seller payouts, verified-buyer reviews, flash sales, product compare, Google OAuth and a permanent PostgreSQL database.
+**Tech:** `React` · `Node.js` · `Express` · `PostgreSQL` · `JWT`
 
 ---
 
-### 🛒 SwiftCart — E-Commerce Web Platform
+## 🚀 More Live Projects
 
-> **Code:** [GitHub](https://github.com/solaimanSawon/-SwiftCart)
-
-An e-commerce web platform engineered for seamless product catalog navigation and interactive cart workflows.
-
-**Highlights:**
-
-- Responsive mobile-first UI with modern product filtering and search capabilities
-- Modular frontend state architecture for dynamic shopping cart operations
-- Tech: `JavaScript` · `React`
-
----
-
-### 🎓 TeachSmart — Educational Management System
-
-> **Code:** [GitHub](https://github.com/solaimanSawon/teachSmart_in_PHP)
-
-An educational management platform developed using PHP & MySQL for handling student and course administration workflows.
-
-**Highlights:**
-
-- Student and course administration workflows
-- Tech: `PHP` · `MySQL`
+| Project | What it is | Live | Code |
+|---|---|---|---|
+| **BazarERP** | SME trading ERP — purchase/sales, multi-branch stock, dues, P&L | [Live](https://bazarerp.vercel.app) | [GitHub](https://github.com/solaimanSawon/bazarerp) |
+| **ShebaERP** | Hospital & pharmacy ERP — patients, beds, billing, medicine expiry, lab | [Live](https://shebaerp.vercel.app) | [GitHub](https://github.com/solaimanSawon/shebaerp) |
+| **StreamBD** | Video platform — player, subscriptions, comments, trending | [Live](https://streambd-mu.vercel.app) | [GitHub](https://github.com/solaimanSawon/streambd) |
+| **FoodFleet** | Food delivery with live rider tracking map | [Live](https://foodfleet-two.vercel.app) | [GitHub](https://github.com/solaimanSawon/foodfleet) |
+| **CodePath** | Course platform — lesson player, progress, quiz, certificate | [Live](https://codepath-zeta-five.vercel.app) | [GitHub](https://github.com/solaimanSawon/codepath) |
+| **DevBoard** | Drag-and-drop task manager | [Live](https://devboard-indol-rho.vercel.app) | [GitHub](https://github.com/solaimanSawon/devboard) |
+| **Khoroch** | Expense tracker with charts, budgets, CSV export | [Live](https://khoroch-sooty.vercel.app) | [GitHub](https://github.com/solaimanSawon/khoroch) |
+| **ClinicCare** | Doctor appointments with patient & admin panels | [Live](https://cliniccare-two.vercel.app) | [GitHub](https://github.com/solaimanSawon/cliniccare) |
+| **CollabBoard** | Real-time whiteboard — live cursors, chat, sticky notes | [Live](https://collabboard-1o0e.onrender.com) | [GitHub](https://github.com/solaimanSawon/collabboard) |
+| **Bondhu Porikkha** | Shareable friend-quiz links with scores & results | [Live](https://bondhu-porikkha.vercel.app) | — |
+| **Ochhena Adda** | Anonymous 1-to-1 realtime chat with safety filters | [Live](https://ochhena-adda.onrender.com) | — |
+| **GramBangla Games** | Traditional Bangladeshi board games, online multiplayer (in development) | — | — |
+| **Portfolio** | This portfolio — 20 projects, live demos | [Live](https://solaimanmolla.vercel.app) | [GitHub](https://github.com/solaimanSawon/solaiman-portfolio) |
 
 ---
 
-### 📖 QuranAPI — REST API for Quran Data
+## 🔬 Research
 
-> **Code:** [GitHub](https://github.com/solaimanSawon/QuranAPI)
-
-A REST API for Quran data.
-
-**Highlights:**
-
-- Tech: `C#` · `.NET`
-
----
-
-### 🌐 Portfolio — Personal Portfolio Website
-
-> **Live:** [solaimanmolla.vercel.app](https://solaimanmolla.vercel.app/) · **Code:** [GitHub](https://github.com/solaimanSawon/Portfolio)
-
-My personal portfolio website.
-
-**Highlights:**
-
-- Tech: `TypeScript` · `React`
-
----
-
-### More Projects
-
-- 📚 **QuranApp** — [GitHub](https://github.com/solaimanSawon/QuranApp)
-- 🛍️ **Ecommerce-App-with-Admin-Panel** — [GitHub](https://github.com/solaimanSawon/Ecommerce-App-with-Admin-Panel)
-- 🧩 **Problem\_Solving** — [GitHub](https://github.com/solaimanSawon/Problem_Solving)
-- ▶️ **Youtube-api** — [GitHub](https://github.com/solaimanSawon/Youtube-api)
-- 🛒 **nopcommerce-custom** — [GitHub](https://github.com/solaimanSawon/nopcommerce-custom)
+**Deep-Fly39** — deep-learning identification of 39 Bangladeshi butterfly species from 5,928 images. ConvNeXt reached **97.53% test accuracy**, ahead of ResNet-50, MobileNetV3 and EfficientNet-B0. Manuscript in preparation.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend
+**Languages:** C# · JavaScript · TypeScript · Dart · Python · C++ · SQL
+
+**Frontend:** React · Blazor · MudBlazor · Tailwind CSS · HTML · CSS
+
+**Backend:** .NET 10 · ASP.NET Core · Node.js · Express · Socket.IO · REST APIs · JWT
+
+**Mobile:** Flutter · Dart
+
+**Databases:** SQL Server · PostgreSQL · MongoDB · MySQL
+
+**Tools:** Git · GitHub · Vercel · Render · Postman · VS Code · Visual Studio
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,html,css" />
-</p>
-
-> Blazor · MudBlazor · React · Tailwind CSS
-
-### Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,php" />
-</p>
-
-> REST APIs · JWT · Bcrypt
-
-### Mobile
-
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart" />
-</p>
-
-> Flutter
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-</p>
-
-> SQL Server · MySQL · MongoDB
-
-### DevOps & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vercel" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,ts,js,nodejs,express,flutter,dart,postgres,mysql,mongodb,python,cpp,git,github,vercel" />
 </p>
 
 ---
@@ -202,35 +119,21 @@ My personal portfolio website.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=solaimanSawon&show\_icons=true&theme=radical&border\_radius=10&hide\_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solaimanSawon&layout=compact&theme=radical&border\_radius=10&hide\_border=true" height="165" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=solaimanSawon&theme=radical&border\_radius=10&hide\_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=solaimanSawon&show_icons=true&theme=radical&border_radius=10&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solaimanSawon&layout=compact&theme=radical&border_radius=10&hide_border=true" height="165" />
 </p>
 
 ---
 
-## 🏅 Highlights & Activities
+## 🏅 Highlights
 
-- 🎓 **B.Sc in Computer Science & Engineering** — Daffodil International University, 2026 · CGPA 3.10 / 4.00
-- 💼 **Junior Software Engineer** at Pirthe Limited, building Agro\_Pirthe in production
-- 🐄 Production experience with .NET, Blazor, SQL Server, and Flutter
-- 📚 Exploring: Advanced System Design, Backend Optimization, and Docker
-
----
-
-## 🌐 Find Me Online
-
-<p>
-  <a href="https://solaimanmolla.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=vercel" /></a>
-  <a href="https://www.linkedin.com/in/solaiman-molla-sawon/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" /></a>
-  <a href="mailto:solaimansawon777@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail" /></a>
-  <a href="https://x.com/01solaimansawon"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x" /></a>
-</p>
+- 🎓 **B.Sc. in Computer Science & Engineering** — Daffodil International University, 2026 · CGPA 3.10 / 4.00
+- 💼 **Junior Software Engineer** at Pirthe Limited — production ERP with .NET, Blazor, SQL Server and Flutter
+- 🏆 Codeforces **1448 (Specialist)** · LeetCode **1749** · CodeChef **1660**
+- 🔬 Deep-Fly39 research — **97.53%** test accuracy, manuscript in preparation
 
 ---
 
 <p align="center">
-  <i>"I build production web applications end to end — from database and API design to the user interface."</i>
+  <i>"I build production systems end to end — from database and API design to the user interface."</i>
 </p>
