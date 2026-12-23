@@ -76,9 +76,9 @@ Buyer, seller and admin panels; transactional checkout with stock control, coupo
 |---|---|---|---|
 | **BazarERP** | SME trading ERP — purchase/sales, multi-branch stock, dues, P&L | [Live](https://bazarerp.vercel.app) | [GitHub](https://github.com/solaimanSawon/bazarerp) |
 | **ShebaERP** | Hospital & pharmacy ERP — patients, beds, billing, medicine expiry, lab | [Live](https://shebaerp.vercel.app) | [GitHub](https://github.com/solaimanSawon/shebaerp) |
-| **StreamBD** | Video platform — player, subscriptions, comments, trending | [Live](https://streambd-mu.vercel.app) | [GitHub](https://github.com/solaimanSawon/streambd) |
-| **FoodFleet** | Food delivery with live rider tracking map | [Live](https://foodfleet-two.vercel.app) | [GitHub](https://github.com/solaimanSawon/foodfleet) |
-| **CodePath** | Course platform — lesson player, progress, quiz, certificate | [Live](https://codepath-zeta-five.vercel.app) | [GitHub](https://github.com/solaimanSawon/codepath) |
+| **StreamBD** | Video platform — player, subscriptions, comments, trending | [Live](https://streambdbd.vercel.app) | [GitHub](https://github.com/solaimanSawon/streambd) |
+| **FoodFleet** | Food delivery with live rider tracking map | [Live](https://foodfleetbd.vercel.app) | [GitHub](https://github.com/solaimanSawon/foodfleet) |
+| **CodePath** | Course platform — lesson player, progress, quiz, certificate | [Live](https://codepathbd.vercel.app) | [GitHub](https://github.com/solaimanSawon/codepath) |
 | **DevBoard** | Drag-and-drop task manager | [Live](https://devboard-indol-rho.vercel.app) | [GitHub](https://github.com/solaimanSawon/devboard) |
 | **Khoroch** | Expense tracker with charts, budgets, CSV export | [Live](https://khoroch-sooty.vercel.app) | [GitHub](https://github.com/solaimanSawon/khoroch) |
 | **ClinicCare** | Doctor appointments with patient & admin panels | [Live](https://cliniccare-two.vercel.app) | [GitHub](https://github.com/solaimanSawon/cliniccare) |
