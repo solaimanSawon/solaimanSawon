@@ -45,7 +45,7 @@ Modular ERP for cattle, stock, investors, milk collection/sales, daily tasks, in
 **Tech:** `.NET 10` · `Blazor` · `MudBlazor` · `SQL Server` · `Flutter`
 
 ### 🧰 SoftStack — Software Marketplace
-> **Live:** [softstack-eight.vercel.app](https://softstack-eight.vercel.app) · **Code:** [GitHub](https://github.com/solaimanSawon/softstack)
+> **Live:** [softstackbd.vercel.app](https://softstackbd.vercel.app) · **Code:** [GitHub](https://github.com/solaimanSawon/softstack)
 
 AWS Marketplace-style catalogue of business software with category/search/filter, monthly–yearly plans, subscriptions with invoices, verified-subscriber reviews, a seller centre with pending approval, and an admin panel with commission tracking.
 **Tech:** `Node.js` · `Express` · `JavaScript` · `Vercel`
