@@ -83,7 +83,6 @@ Buyer, seller and admin panels; transactional checkout with stock control, coupo
 | **Khoroch** | Expense tracker with charts, budgets, CSV export | [Live](https://khoroch-sooty.vercel.app) | [GitHub](https://github.com/solaimanSawon/khoroch) |
 | **ClinicCare** | Doctor appointments with patient & admin panels | [Live](https://cliniccare-two.vercel.app) | [GitHub](https://github.com/solaimanSawon/cliniccare) |
 | **CollabBoard** | Real-time whiteboard — live cursors, chat, sticky notes | [Live](https://collabboard-1o0e.onrender.com) | [GitHub](https://github.com/solaimanSawon/collabboard) |
-| **Bondhu Porikkha** | Shareable friend-quiz links with scores & results | [Live](https://bondhu-porikkha.vercel.app) | [GitHub](https://github.com/solaimanSawon/bondhu-porikkha) |
 | **Ochhena Adda** | Anonymous 1-to-1 realtime chat with safety filters | [Live](https://ochhena-adda.onrender.com) | [GitHub](https://github.com/solaimanSawon/ochhena-adda) |
 | **GramBangla Games** | Traditional Bangladeshi board games, online multiplayer | [Live](https://gram-bangla-games.onrender.com) | [GitHub](https://github.com/solaimanSawon/gram-bangla-games) |
 | **Portfolio** | This portfolio — 20 projects, live demos | [Live](https://solaimanmolla.vercel.app) | [GitHub](https://github.com/solaimanSawon/solaiman-portfolio) |
